@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="340" viewBox="0 0 800 340" role="img" aria-label="Scorecard: 48 of 48 tests pass; static scan of the full folder reports 0 findings, risk 0, SAFE, completeness complete">
+  <title>Scorecard</title>
+  <rect width="800" height="340" fill="#0f172a"/>
+  <g font-family="Segoe UI, Arial, sans-serif">
+    <text x="40" y="56" font-size="28" font-weight="700" fill="#f8fafc">hardening-infrastructure-code scorecard</text>
+    <rect x="40" y="86" width="340" height="110" rx="14" fill="#14532d"/>
+    <text x="60" y="126" font-size="18" fill="#bbf7d0">Unit tests</text>
+    <text x="60" y="176" font-size="48" font-weight="700" fill="#f0fdf4">48 / 48 pass</text>
+    <rect x="420" y="86" width="340" height="110" rx="14" fill="#14532d"/>
+    <text x="440" y="126" font-size="18" fill="#bbf7d0">Static scan, full folder</text>
+    <text x="440" y="176" font-size="48" font-weight="700" fill="#f0fdf4">0 SAFE</text>
+    <rect x="40" y="216" width="340" height="90" rx="14" fill="#1e293b"/>
+    <text x="60" y="250" font-size="18" fill="#94a3b8">Detection rules / eval scenarios</text>
+    <text x="60" y="288" font-size="30" font-weight="700" fill="#f8fafc">30 / 7</text>
+    <rect x="420" y="216" width="340" height="90" rx="14" fill="#1e293b"/>
+    <text x="440" y="250" font-size="18" fill="#94a3b8">Findings / risk / completeness</text>
+    <text x="440" y="288" font-size="26" font-weight="700" fill="#f8fafc">0 / 0 / complete</text>
+  </g>
+</svg>

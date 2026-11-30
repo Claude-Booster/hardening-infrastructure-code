@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="Hardening Infrastructure Code banner">
+  <title>Hardening Infrastructure Code</title>
+  <rect width="1200" height="300" fill="#0f172a"/>
+  <rect x="40" y="40" width="220" height="220" rx="24" fill="#1e293b" stroke="#38bdf8" stroke-width="4"/>
+  <path d="M150 80 L222 108 L222 160 C222 198 192 224 150 240 C108 224 78 198 78 160 L78 108 Z" fill="#0ea5e9"/>
+  <path d="M118 160 L142 184 L186 132" fill="none" stroke="#0f172a" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="300" y="130" font-family="Segoe UI, Arial, sans-serif" font-size="56" font-weight="700" fill="#f8fafc">Hardening Infrastructure Code</text>
+  <text x="300" y="180" font-family="Segoe UI, Arial, sans-serif" font-size="26" fill="#93c5fd">Terraform, Kubernetes, Dockerfile review with benchmark-mapped fixes</text>
+  <text x="300" y="230" font-family="Consolas, monospace" font-size="22" fill="#94a3b8">read-only  |  Read, Grep, Glob  |  human applies the fix</text>
+</svg>
