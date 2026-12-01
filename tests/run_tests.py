@@ -367,10 +367,18 @@ def read_text(path):
         return fh.read()
 
 
+# Hardening files are repository tooling, not part of the skill (see the submission set).
+REPO_INFRA = {".git", ".githooks", ".github", ".gitignore", "CLAUDE.md"}
+
+
 def all_files():
+    """Yield the skill's own files: everything except the top-level repository tooling."""
     for base, dirs, files in os.walk(ROOT):
-        dirs[:] = [d for d in dirs if d not in ("__pycache__", ".git")]
+        top = os.path.normpath(base) == os.path.normpath(ROOT)
+        dirs[:] = [d for d in dirs if d != "__pycache__" and not (top and d in REPO_INFRA)]
         for f in files:
+            if top and f in REPO_INFRA:
+                continue
             yield os.path.join(base, f)
 
 
@@ -393,15 +401,14 @@ class TestFrontmatter(unittest.TestCase):
             self.assertNotIn(bad, name)
 
     def test_description(self):
-        desc = re.search(r"description: >-\n((?:  .*\n?)+)", self.fm).group(1)
-        desc = " ".join(desc.split())
+        desc = re.search(r"(?m)^description: (\S.*)$", self.fm).group(1).strip()
         self.assertLessEqual(len(desc), 1024)
         self.assertNotRegex(desc, r"[<>]")
         self.assertTrue(desc.startswith("Reviews"))
         self.assertIn("Use when", desc)
 
     def test_allowed_tools_match_spec(self):
-        self.assertIn("allowed-tools: [Read, Grep, Glob]", self.fm)
+        self.assertRegex(self.fm, r"(?m)^allowed-tools: Read, Grep, Glob$")
 
     def test_body_length(self):
         self.assertLess(len(self.text.splitlines()), 500)

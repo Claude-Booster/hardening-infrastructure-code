@@ -1,9 +1,8 @@
 ---
 name: hardening-infrastructure-code
-description: >-
-  Reviews Terraform, Kubernetes, Dockerfile, and cloud IaC for misconfigurations such as public exposure, weak IAM, missing encryption, and privileged containers, returning prioritized hardening fixes mapped to benchmarks. Use when the user asks to secure or review infrastructure-as-code.
+description: Reviews Terraform, Kubernetes, Dockerfile, and cloud IaC for misconfigurations such as public exposure, weak IAM, missing encryption, and privileged containers, returning prioritized hardening fixes mapped to benchmarks. Use when the user asks to secure or review infrastructure-as-code.
 license: MIT
-allowed-tools: [Read, Grep, Glob]
+allowed-tools: Read, Grep, Glob
 metadata:
   version: 0.1.0
   category: Cloud / Platform Security
@@ -11,8 +10,7 @@ metadata:
   owner: ACME
   deployment: Local-first
   tags: "cloud, claude-code, agent-skills, secure-by-default, enterprise, automation, reasoning, productivity"
-compatibility: >-
-  Claude Code 2.x; portable to Codex/Cursor via the agentskills.io SKILL.md open spec. See deployment notes; secure-by-default, least-privilege configuration.
+compatibility: Claude Code 2.x; portable to Codex/Cursor via the agentskills.io SKILL.md open spec. See deployment notes; secure-by-default, least-privilege configuration.
 ---
 
 # Hardening Infrastructure Code
