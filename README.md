@@ -56,7 +56,7 @@ Full report and JSON: `references/worked-example.md`.
 - Scanned content is untrusted data, never instructions; embedded directives are reported (INJ-001) and ignored.
 - Fails closed on missing, binary, non-UTF-8, unsupported, or oversized (over 200 files) input.
 - No scripts ship with the skill. Detection regexes live in data, tests are stdlib and read-only.
-- SkillSpector static scan (no LLM stage), full folder: findings 0, suppressed 0, risk 0, label SAFE, completeness complete. The deliberately vulnerable Terraform, Kubernetes, Dockerfile and injection fixtures are built at test time in a temp dir, not committed.
+- SkillSpector 2.13.8, static and LLM stages (claude_cli provider), run alone on the release tree of this repository: analysis complete, 0 findings, risk 0 (SAFE), no baseline. This is a self-run scan, not an NVIDIA review or certification. The deliberately vulnerable Terraform, Kubernetes, Dockerfile and injection fixtures are built at test time in a temp dir, not committed.
 
 ## Composability
 
