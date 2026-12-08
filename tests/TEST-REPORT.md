@@ -16,6 +16,6 @@ Coverage by area:
 
 Vulnerable Terraform, Kubernetes, Dockerfile and injection fixtures and the CloudFormation sample are built at test time (temp dir or in memory), not committed. The skill's reasoning steps (judgement, self-check) are LLM behaviour; they are covered by the golden worked example plus the checklist assertions.
 
-## SkillSpector static scan (no LLM stage)
+## SkillSpector scan
 
-Full folder, default mode: findings 0, suppressed 0, risk 0, label SAFE, completeness complete.
+SkillSpector 2.13.9, static and LLM stages (claude_cli provider), run alone on the release tree of this repository: analysis complete, 0 findings, risk 0 (SAFE), no baseline. This is a self-run scan, not an NVIDIA review or certification.
